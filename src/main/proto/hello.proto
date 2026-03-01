@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "com.example.grpc";
+option java_outer_classname = "HelloWorldProto";
+
+service Greeter {
+  rpc SayHello (HelloRequest) returns (HelloReply) {}
+}
+
+message HelloRequest {
+  int32 param1 = 1;
+  int32 param2 = 2;
+}
+
+message HelloReply {
+  int32 parameter1 = 1;
+}
